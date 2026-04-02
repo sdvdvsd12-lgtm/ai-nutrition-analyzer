@@ -1,0 +1,5 @@
+{
+  "name": "AI Nutrition Analyzer",
+  "description": "Upload a food photo to get a detailed nutritional breakdown, calorie estimation, and balance assessment.",
+  "requestFramePermissions": []
+}
